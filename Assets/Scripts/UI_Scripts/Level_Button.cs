@@ -1,4 +1,5 @@
-﻿using Script;
+﻿
+using Script;
 using System.Collections;
 using UnityEngine;
 using UnityEngine.Purchasing;
@@ -10,11 +11,13 @@ public class Level_Button : MonoBehaviour
 {
     [Header("Level Details")]
     [SerializeField] private string sceneNameToLoad = "MainGame";
-    [SerializeField] private int levelToLoad = 1; // 1-based
+    [SerializeField] private int levelToLoad = 1;
     [SerializeField] private bool isPaidLevel = false;
 
-    [Header("Visuals")]
-    public GameObject lockImage;
+    [Header("Level Status Images")]
+    [SerializeField] private GameObject lockedImage;
+    [SerializeField] private GameObject unlockedImage;
+    [SerializeField] private GameObject completedImage;
 
     [Header("Menus")]
     [SerializeField] private LevelSelectionUI levelSelectionUI;
@@ -28,7 +31,11 @@ public class Level_Button : MonoBehaviour
     private void Awake()
     {
         EnsureInitialized();
+
         levelButton.interactable = false;
+
+        // Hide all status images initially
+        UpdateLevelImages(false);
     }
 
     private void Start()
@@ -45,12 +52,35 @@ public class Level_Button : MonoBehaviour
             levelButton = GetComponent<Button>();
     }
 
+    // Update Locked, Unlocked and Completed images
+    private void UpdateLevelImages(bool unlocked)
+    {
+        int playerLevel = PlayerPrefs.GetInt(
+            StringsData.playerLevel, 1);
+
+        // Current playerLevel represents the next level to unlock.
+        bool completed = playerLevel > levelToLoad;
+
+        if (lockedImage)
+            lockedImage.SetActive(!unlocked && !completed);
+
+        if (unlockedImage)
+            unlockedImage.SetActive(unlocked && !completed);
+
+        if (completedImage)
+            completedImage.SetActive(completed);
+    }
+
     // Called from LevelSelectionUI
     public void SetUnlocked(bool unlocked)
     {
         EnsureInitialized();
 
-        int unlockedAll = PlayerPrefs.GetInt(StringsData.unlockedAllLevels, 0);
+        int unlockedAll = PlayerPrefs.GetInt(
+            StringsData.unlockedAllLevels, 0);
+
+        int playerLevel = PlayerPrefs.GetInt(
+            StringsData.playerLevel, 1);
 
         levelButton.onClick.RemoveAllListeners();
 
@@ -59,8 +89,7 @@ public class Level_Button : MonoBehaviour
         {
             levelButton.interactable = true;
 
-            if (lockImage)
-                lockImage.SetActive(false);
+            UpdateLevelImages(true);
 
             levelButton.onClick.AddListener(LoadLevel);
             return;
@@ -69,18 +98,17 @@ public class Level_Button : MonoBehaviour
         // Special case: Level 5 after completing Level 4
         if (isPaidLevel && levelToLoad == 5)
         {
-            int playerLevel = PlayerPrefs.GetInt(StringsData.playerLevel, 1);
-
             if (playerLevel >= 5)
             {
+                bool purchased = unlockedAll == 1;
+
                 levelButton.interactable = true;
 
-                if (lockImage)
-                    lockImage.SetActive(false);
+                UpdateLevelImages(purchased);
 
                 levelButton.onClick.AddListener(() =>
                 {
-                    if (unlockedAll == 1)
+                    if (purchased)
                     {
                         LoadLevel();
                     }
@@ -100,8 +128,7 @@ public class Level_Button : MonoBehaviour
         {
             levelButton.interactable = true;
 
-            if (lockImage)
-                lockImage.SetActive(true);
+            UpdateLevelImages(false);
 
             levelButton.onClick.AddListener(() =>
             {
@@ -115,8 +142,7 @@ public class Level_Button : MonoBehaviour
         // Normal level
         levelButton.interactable = unlocked;
 
-        if (lockImage)
-            lockImage.SetActive(!unlocked);
+        UpdateLevelImages(unlocked);
 
         if (unlocked)
             levelButton.onClick.AddListener(LoadLevel);
@@ -125,7 +151,9 @@ public class Level_Button : MonoBehaviour
     // Compatibility method
     public void UnLockLevel()
     {
-        int playerLevel = PlayerPrefs.GetInt(StringsData.playerLevel, 1);
+        int playerLevel = PlayerPrefs.GetInt(
+            StringsData.playerLevel, 1);
+
         bool unlocked = playerLevel >= levelToLoad;
 
         SetUnlocked(unlocked);
@@ -133,8 +161,10 @@ public class Level_Button : MonoBehaviour
 
     private void LoadLevel()
     {
-        int unlockedAll = PlayerPrefs.GetInt(StringsData.unlockedAllLevels, 0);
+        int unlockedAll = PlayerPrefs.GetInt(
+            StringsData.unlockedAllLevels, 0);
 
+        // Check paid level access
         if (isPaidLevel && unlockedAll == 0)
         {
             if (levelSelectionUI != null)
@@ -144,11 +174,11 @@ public class Level_Button : MonoBehaviour
         }
 
         // Save selected level
-        PlayerPrefs.SetInt(StringsData.levelToLoad, levelToLoad);
+        PlayerPrefs.SetInt(
+            StringsData.levelToLoad, levelToLoad);
+
         PlayerPrefs.Save();
 
-        // Load the configured scene directly by name.
-        // No tutorial redirection.
         string targetScene = sceneNameToLoad;
 
         // Configure loading screen
@@ -177,6 +207,24 @@ public class Level_Button : MonoBehaviour
         yield return new WaitForSeconds(3f);
 
         SceneManager.LoadScene(sceneName);
+    }
+
+    // Call this when player successfully completes a level
+    public void CompleteLevel()
+    {
+        int currentLevel = PlayerPrefs.GetInt(
+            StringsData.levelToLoad, 1);
+
+        int playerLevel = PlayerPrefs.GetInt(
+            StringsData.playerLevel, 1);
+
+        if (playerLevel <= currentLevel)
+        {
+            PlayerPrefs.SetInt(
+                StringsData.playerLevel, currentLevel + 1);
+        }
+
+        PlayerPrefs.Save();
     }
 
     public int GetLevelNumberSafe()

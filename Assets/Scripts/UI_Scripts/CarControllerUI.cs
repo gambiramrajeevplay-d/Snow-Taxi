@@ -369,4 +369,9 @@ public class CarControllerUI : MonoBehaviour
         tempUnlockAllCars = false;
         UpdateButtons();
     }
+    public void Moreinfo()
+    {
+        Application.OpenURL("https://www.amazon.com/Games-PlayD-Game-Studio-Private-Limited/s?rh=n%3A9209902011%2Cp_4%3APlayD%2BGame%2BStudio%2BPrivate%2BLimited");
+    }
+
 }

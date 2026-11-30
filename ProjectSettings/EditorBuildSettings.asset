@@ -6,6 +6,39 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Scenes/Snow_taxi_levels/UI.unity
+    guid: 74551b5d0349d954c8fbc79d7904fe16
+  - enabled: 1
     path: Assets/Scenes/Snow_taxi_levels/Snow Taxi level_1.unity
     guid: 3df090b4a9b0ccc47b7d65a6e7f3cf26
+  - enabled: 1
+    path: Assets/Scenes/Snow_taxi_levels/Snow Taxi level_2.unity
+    guid: 7cb815e627732c645bec7abaa27599a4
+  - enabled: 1
+    path: Assets/Scenes/Snow_taxi_levels/Snow Taxi level_3.unity
+    guid: 1f6d322d2d8bb32499842fdc3d9565e6
+  - enabled: 1
+    path: Assets/Scenes/Snow_taxi_levels/Snow Taxi level_4.unity
+    guid: 49279a3ef31efaf439321611ed77a1c4
+  - enabled: 1
+    path: Assets/Scenes/Snow_taxi_levels/Snow Taxi level_5.unity
+    guid: 97304036401893f46a4cc78f8073f513
+  - enabled: 1
+    path: Assets/Scenes/Snow_taxi_levels/Snow Taxi level_6.unity
+    guid: 25b5fc7eb83767a4d86d439fa1bb643a
+  - enabled: 1
+    path: Assets/Scenes/Snow_taxi_levels/Snow Taxi level_7.unity
+    guid: cf1652d501dfb314bbd5ac590672358a
+  - enabled: 1
+    path: Assets/Scenes/Snow_taxi_levels/Snow Taxi level_8.unity
+    guid: b35861a8b3fab744894f1dd94c8a719e
+  - enabled: 1
+    path: Assets/Scenes/Snow_taxi_levels/Snow Taxi level_9.unity
+    guid: 980ba1a2998082644ba21ff62d8a962b
+  - enabled: 1
+    path: Assets/Scenes/Snow_taxi_levels/Snow Taxi level_10.unity
+    guid: 35114dfb1bc017d4189a8cb300dbaf9a
+  - enabled: 1
+    path: Assets/Scenes/Snow_taxi_levels/Snow Taxi level_11.unity
+    guid: 05db19d633c9bb045918ee13eed350d6
   m_configObjects: {}
