@@ -1,4 +1,5 @@
-﻿using UnityEngine;
+﻿
+using UnityEngine;
 using TMPro;
 
 public class CoinCollector : MonoBehaviour
@@ -7,19 +8,23 @@ public class CoinCollector : MonoBehaviour
 
     [Header("Coin Pickup Sound")]
     public AudioClip coinClip;
+
     [Range(0f, 1f)]
     [SerializeField] private float coinVolume = 1f;
-    [Tooltip("Plays the coin pickup sound. Created automatically if left empty.")]
+
     [SerializeField] private AudioSource pickupSource;
 
-    private int levelCoins = 0; // Level-only coins
+    [Header("Coin Collection Effect")]
+    public GameObject coinCollectEffectPrefab;
+    public float effectDestroyTime = 2f;
+
+    private int levelCoins = 0;
 
     void Awake()
     {
         SetupPickupSource();
     }
 
-    // Creates a dedicated AudioSource for the coin pickup sound.
     private void SetupPickupSource()
     {
         if (pickupSource == null)
@@ -32,11 +37,10 @@ public class CoinCollector : MonoBehaviour
 
     void Start()
     {
-        // Reset level coins
         levelCoins = 0;
 
-        // Find Coin UI
         GameObject textObj = GameObject.FindGameObjectWithTag("CoinText");
+
         if (textObj != null)
         {
             coinText = textObj.GetComponent<TextMeshProUGUI>();
@@ -46,7 +50,7 @@ public class CoinCollector : MonoBehaviour
             Debug.LogError("CoinText not found! Make sure tag is set.");
         }
 
-        UpdateCoinUI(); // will show 0 at start
+        UpdateCoinUI();
     }
 
     private void OnTriggerEnter(Collider other)
@@ -59,8 +63,13 @@ public class CoinCollector : MonoBehaviour
 
             other.gameObject.AddComponent<CollectedFlag>();
 
-            // Play particles
-            ParticleSystem[] particles = other.GetComponentsInChildren<ParticleSystem>();
+            // Spawn coin collection effect
+            PlayCoinCollectEffect(other.transform.position);
+
+            // Play existing coin particles
+            ParticleSystem[] particles =
+                other.GetComponentsInChildren<ParticleSystem>();
+
             foreach (ParticleSystem ps in particles)
             {
                 ps.transform.parent = null;
@@ -68,10 +77,10 @@ public class CoinCollector : MonoBehaviour
                 Destroy(ps.gameObject, ps.main.duration);
             }
 
-            // Play sound
+            // Play coin sound
             PlayCoinSound();
 
-            // Add to LEVEL coins (paid out by GameManager when the level ends)
+            // Add level coins
             levelCoins++;
 
             UpdateCoinUI();
@@ -81,13 +90,27 @@ public class CoinCollector : MonoBehaviour
         }
     }
 
+    private void PlayCoinCollectEffect(Vector3 position)
+    {
+        if (coinCollectEffectPrefab == null)
+            return;
+
+        GameObject effect = Instantiate(
+            coinCollectEffectPrefab,
+            position,
+            Quaternion.identity
+        );
+
+        Destroy(effect, effectDestroyTime);
+    }
+
     private void PlayCoinSound()
     {
         if (pickupSource == null || coinClip == null)
             return;
 
-        // Respect the player's mute setting.
         AudioManagerPause.Initialize();
+
         if (AudioManagerPause.IsMuted)
             return;
 
@@ -99,7 +122,7 @@ public class CoinCollector : MonoBehaviour
     {
         if (coinText != null)
         {
-            coinText.text = levelCoins.ToString(); // ONLY LEVEL COINS
+            coinText.text = levelCoins.ToString();
         }
     }
 

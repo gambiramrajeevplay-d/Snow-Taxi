@@ -96,7 +96,7 @@ LightmapSettings:
     m_ExportTrainingData: 0
     m_TrainingDataDestination: TrainingData
     m_LightProbeSampleCountMultiplier: 4
-  m_LightingDataAsset: {fileID: 0}
+  m_LightingDataAsset: {fileID: 112000000, guid: 893100bbc29151f46bc877369fef1d7b, type: 2}
   m_LightingSettings: {fileID: 0}
 --- !u!196 &4
 NavMeshSettings:
@@ -18330,7 +18330,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: f837c656192d9314e99e2b034be4aa54, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 92b350bf1ef779d459393d2ce3669893, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -91337,75 +91337,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1122696903492795794
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1122696903495803116}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 462e22eee92c8f1429c49051e3eae632, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  breakableSkeletonPrefab: {fileID: 3098000407206897507, guid: 5664d57077d50de48b73efb45d4abd5b, type: 3}
-  obstacleLayers:
-    serializedVersion: 2
-    m_Bits: 128
-  minimumImpactSpeed: 3
-  hitCooldown: 0.5
-  carSpawnOffset: {x: 0, y: 0.5, z: 0}
-  spawnSpread: {x: 0.8, y: 0.4, z: 1.2}
-  boneMass: 0.2
-  explosionForce: 3
-  explosionRadius: 1.5
-  upwardForce: 1
-  spinForce: 2
-  boneSpawnInterval: 0.15
-  addBoxColliders: 1
-  boneLifetime: 12
-  skeletonSound: {fileID: 8300000, guid: 3398ba63f56ed174f877499fc9d0dbfe, type: 3}
-  soundInterval: 10
-  soundVolume: 1
-  playSoundImmediately: 1
-  triggerLevelFail: 1
---- !u!114 &1122696903492795795
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1122696903495803116}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 06879672b9543184d8ee24d357b69487, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  visualRoot: {fileID: 1122696903495680242}
-  countdownSeconds: 10
-  rewindSeconds: 5
-  squashExpandDuration: 0.12
-  squashExpandMultiplier: 1.2
-  squashYMultiplier: 0.72
-  squashXZMultiplier: 1.12
-  shrinkDuration: 0.5
-  hiddenHoldDuration: 0.06
-  growDuration: 0.5
-  growBounce: 1.4
-  shrinkWindUp: 0.8
-  groundLayer:
-    serializedVersion: 2
-    m_Bits: 64
-  groundRayStartHeight: 5
-  groundRayDistance: 20
-  groundClearance: 0.05
-  recordInterval: 0.02
-  vampireSound: {fileID: 8300000, guid: cb081480f66e4894f9ca736d66283da6, type: 3}
-  soundInterval: 10
-  soundVolume: 1
-  playSoundImmediately: 1
-  logCountdown: 1
 --- !u!54 &1122696903492795796
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -91422,28 +91353,6 @@ Rigidbody:
   m_Interpolate: 1
   m_Constraints: 0
   m_CollisionDetection: 0
---- !u!114 &1122696903492795797
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1122696903495803116}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 919dd86a8e0dd7c4dbd08335734a098a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  carVisualRoot: {fileID: 1122696903495680242}
-  minScaleMultiplier: 0.3
-  maxScaleMultiplier: 1.3
-  minWaitTime: 5
-  maxWaitTime: 10
-  scaleTransitionDuration: 0.75
-  witchSound: {fileID: 8300000, guid: a47950ee3eee339468e432f1085c6b5b, type: 3}
-  soundInterval: 10
-  soundVolume: 1
-  playSoundImmediately: 1
 --- !u!54 &1122696903492824142
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -92410,9 +92319,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1122696903495680242}
   - component: {fileID: 1122696903492795796}
-  - component: {fileID: 1122696903492795797}
-  - component: {fileID: 1122696903492795794}
-  - component: {fileID: 1122696903492795795}
   m_Layer: 0
   m_Name: Player Car_2
   m_TagString: Player
@@ -93103,7 +93009,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1122696903495678028}
-  - component: {fileID: 1122696903505719304}
   m_Layer: 0
   m_Name: Wheel Camera
   m_TagString: Player
@@ -94625,7 +94530,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1122696903496007422}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: c72887219efa8994d938b47f07b6625e, type: 3}
   m_Name: 
@@ -94727,18 +94632,6 @@ MonoBehaviour:
   inertia: 1
   flare: {fileID: 12100000, guid: ce173f431d1c4084a9ae42f80a202c16, type: 2}
   refreshRate: 30
---- !u!114 &1122696903505719304
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1122696903496037606}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1bc8ca0593957224185acb02da2730dc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!114 &1122696903505720006
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -94763,7 +94656,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1122696903496005962}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 7e4da86b1967f124486cd5cf4530fe9f, type: 3}
   m_Name: 
@@ -95775,7 +95668,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8879945776773694784}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5cc3a1b54bd892d48a90638769f8334d, type: 3}
   m_Name: 
@@ -96353,7 +96246,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2204807580336142329}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b8f2810a20460894690b9c5d4b433d23, type: 3}
   m_Name: 
@@ -96401,7 +96294,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2204807580530943916}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b8f2810a20460894690b9c5d4b433d23, type: 3}
   m_Name: 
@@ -96562,7 +96455,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2204807582010836815}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b8f2810a20460894690b9c5d4b433d23, type: 3}
   m_Name: 
@@ -96598,7 +96491,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2204807582021715268}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b8f2810a20460894690b9c5d4b433d23, type: 3}
   m_Name: 
@@ -96999,7 +96892,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2800319409344461569}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b8f2810a20460894690b9c5d4b433d23, type: 3}
   m_Name: 
@@ -97035,7 +96928,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2800319409355077898}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b8f2810a20460894690b9c5d4b433d23, type: 3}
   m_Name: 
@@ -97196,7 +97089,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2800319411026889148}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b8f2810a20460894690b9c5d4b433d23, type: 3}
   m_Name: 
@@ -97277,7 +97170,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2800319411100522985}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b8f2810a20460894690b9c5d4b433d23, type: 3}
   m_Name: 
@@ -97343,7 +97236,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2941108661141299797}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b8f2810a20460894690b9c5d4b433d23, type: 3}
   m_Name: 
@@ -97454,7 +97347,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2941108661298295296}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b8f2810a20460894690b9c5d4b433d23, type: 3}
   m_Name: 
@@ -97472,7 +97365,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2941108661708706531}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b8f2810a20460894690b9c5d4b433d23, type: 3}
   m_Name: 
@@ -97616,7 +97509,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2941108661748945128}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b8f2810a20460894690b9c5d4b433d23, type: 3}
   m_Name: 
@@ -108581,18 +108474,6 @@ MonoBehaviour:
   inertia: 1
   flare: {fileID: 12100000, guid: ce173f431d1c4084a9ae42f80a202c16, type: 2}
   refreshRate: 30
---- !u!114 &4022041676574232141
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4022041676584995491}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1bc8ca0593957224185acb02da2730dc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!114 &4022041676574238551
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -108726,7 +108607,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4022041676585027343}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 7e4da86b1967f124486cd5cf4530fe9f, type: 3}
   m_Name: 
@@ -108738,7 +108619,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4022041676585025723}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: c72887219efa8994d938b47f07b6625e, type: 3}
   m_Name: 
@@ -111118,9 +110999,6 @@ GameObject:
   m_Component:
   - component: {fileID: 4022041676585320119}
   - component: {fileID: 4022041676590334929}
-  - component: {fileID: 4022041676590334928}
-  - component: {fileID: 4022041676590334935}
-  - component: {fileID: 4022041676590334934}
   m_Layer: 0
   m_Name: Player Car_6
   m_TagString: Player
@@ -111428,7 +111306,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4022041676585354761}
-  - component: {fileID: 4022041676574232141}
   m_Layer: 0
   m_Name: Wheel Camera
   m_TagString: Player
@@ -112738,28 +112615,6 @@ Rigidbody:
   m_Interpolate: 1
   m_Constraints: 0
   m_CollisionDetection: 0
---- !u!114 &4022041676590334928
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4022041676584967849}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 919dd86a8e0dd7c4dbd08335734a098a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  carVisualRoot: {fileID: 4022041676585320119}
-  minScaleMultiplier: 0.3
-  maxScaleMultiplier: 1.3
-  minWaitTime: 5
-  maxWaitTime: 10
-  scaleTransitionDuration: 0.75
-  witchSound: {fileID: 8300000, guid: a47950ee3eee339468e432f1085c6b5b, type: 3}
-  soundInterval: 10
-  soundVolume: 1
-  playSoundImmediately: 1
 --- !u!54 &4022041676590334929
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -112776,75 +112631,6 @@ Rigidbody:
   m_Interpolate: 1
   m_Constraints: 0
   m_CollisionDetection: 0
---- !u!114 &4022041676590334934
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4022041676584967849}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 06879672b9543184d8ee24d357b69487, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  visualRoot: {fileID: 4022041676585320119}
-  countdownSeconds: 10
-  rewindSeconds: 5
-  squashExpandDuration: 0.12
-  squashExpandMultiplier: 1.2
-  squashYMultiplier: 0.72
-  squashXZMultiplier: 1.12
-  shrinkDuration: 0.5
-  hiddenHoldDuration: 0.06
-  growDuration: 0.5
-  growBounce: 1.4
-  shrinkWindUp: 0.8
-  groundLayer:
-    serializedVersion: 2
-    m_Bits: 64
-  groundRayStartHeight: 5
-  groundRayDistance: 20
-  groundClearance: 0.05
-  recordInterval: 0.02
-  vampireSound: {fileID: 8300000, guid: cb081480f66e4894f9ca736d66283da6, type: 3}
-  soundInterval: 10
-  soundVolume: 1
-  playSoundImmediately: 1
-  logCountdown: 1
---- !u!114 &4022041676590334935
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4022041676584967849}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 462e22eee92c8f1429c49051e3eae632, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  breakableSkeletonPrefab: {fileID: 3098000407206897507, guid: 5664d57077d50de48b73efb45d4abd5b, type: 3}
-  obstacleLayers:
-    serializedVersion: 2
-    m_Bits: 128
-  minimumImpactSpeed: 3
-  hitCooldown: 0.5
-  carSpawnOffset: {x: 0, y: 0.5, z: 0}
-  spawnSpread: {x: 0.8, y: 0.4, z: 1.2}
-  boneMass: 0.2
-  explosionForce: 3
-  explosionRadius: 1.5
-  upwardForce: 1
-  spinForce: 2
-  boneSpawnInterval: 0.15
-  addBoxColliders: 1
-  boneLifetime: 12
-  skeletonSound: {fileID: 8300000, guid: 3398ba63f56ed174f877499fc9d0dbfe, type: 3}
-  soundInterval: 10
-  soundVolume: 1
-  playSoundImmediately: 1
-  triggerLevelFail: 1
 --- !u!1 &4022433205539136297
 GameObject:
   m_ObjectHideFlags: 0
@@ -113138,7 +112924,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4863413536899349253}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5cc3a1b54bd892d48a90638769f8334d, type: 3}
   m_Name: 
@@ -114544,97 +114330,6 @@ Rigidbody:
   m_Interpolate: 1
   m_Constraints: 0
   m_CollisionDetection: 0
---- !u!114 &4169621373146015801
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4169621373149033792}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 919dd86a8e0dd7c4dbd08335734a098a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  carVisualRoot: {fileID: 4169621373148878174}
-  minScaleMultiplier: 0.3
-  maxScaleMultiplier: 1.3
-  minWaitTime: 5
-  maxWaitTime: 10
-  scaleTransitionDuration: 0.75
-  witchSound: {fileID: 8300000, guid: a47950ee3eee339468e432f1085c6b5b, type: 3}
-  soundInterval: 10
-  soundVolume: 1
-  playSoundImmediately: 1
---- !u!114 &4169621373146015806
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4169621373149033792}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 462e22eee92c8f1429c49051e3eae632, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  breakableSkeletonPrefab: {fileID: 3098000407206897507, guid: 5664d57077d50de48b73efb45d4abd5b, type: 3}
-  obstacleLayers:
-    serializedVersion: 2
-    m_Bits: 128
-  minimumImpactSpeed: 3
-  hitCooldown: 0.5
-  carSpawnOffset: {x: 0, y: 0.5, z: 0}
-  spawnSpread: {x: 0.8, y: 0.4, z: 1.2}
-  boneMass: 0.2
-  explosionForce: 3
-  explosionRadius: 1.5
-  upwardForce: 1
-  spinForce: 2
-  boneSpawnInterval: 0.15
-  addBoxColliders: 1
-  boneLifetime: 12
-  skeletonSound: {fileID: 8300000, guid: 3398ba63f56ed174f877499fc9d0dbfe, type: 3}
-  soundInterval: 10
-  soundVolume: 1
-  playSoundImmediately: 1
-  triggerLevelFail: 1
---- !u!114 &4169621373146015807
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4169621373149033792}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 06879672b9543184d8ee24d357b69487, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  visualRoot: {fileID: 4169621373148878174}
-  countdownSeconds: 10
-  rewindSeconds: 5
-  squashExpandDuration: 0.12
-  squashExpandMultiplier: 1.2
-  squashYMultiplier: 0.72
-  squashXZMultiplier: 1.12
-  shrinkDuration: 0.5
-  hiddenHoldDuration: 0.06
-  growDuration: 0.5
-  growBounce: 1.4
-  shrinkWindUp: 0.8
-  groundLayer:
-    serializedVersion: 2
-    m_Bits: 64
-  groundRayStartHeight: 5
-  groundRayDistance: 20
-  groundClearance: 0.05
-  recordInterval: 0.02
-  vampireSound: {fileID: 8300000, guid: cb081480f66e4894f9ca736d66283da6, type: 3}
-  soundInterval: 10
-  soundVolume: 1
-  playSoundImmediately: 1
-  logCountdown: 1
 --- !u!23 &4169621373146694086
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -116605,9 +116300,6 @@ GameObject:
   m_Component:
   - component: {fileID: 4169621373148878174}
   - component: {fileID: 4169621373146015800}
-  - component: {fileID: 4169621373146015801}
-  - component: {fileID: 4169621373146015806}
-  - component: {fileID: 4169621373146015807}
   m_Layer: 0
   m_Name: Player Car_5
   m_TagString: Player
@@ -116825,7 +116517,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4169621373148900832}
-  - component: {fileID: 4169621373154715044}
   m_Layer: 0
   m_Name: Wheel Camera
   m_TagString: Player
@@ -117786,7 +117477,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4169621373149228262}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 7e4da86b1967f124486cd5cf4530fe9f, type: 3}
   m_Name: 
@@ -117888,18 +117579,6 @@ MonoBehaviour:
   noTexture: 1
   applyAlpha: 0
   multiplier: 1
---- !u!114 &4169621373154715044
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4169621373149192522}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1bc8ca0593957224185acb02da2730dc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!114 &4169621373154715498
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -118004,7 +117683,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4169621373149227858}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: c72887219efa8994d938b47f07b6625e, type: 3}
   m_Name: 
@@ -128801,7 +128480,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5026167006215658672}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b8f2810a20460894690b9c5d4b433d23, type: 3}
   m_Name: 
@@ -128819,7 +128498,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5026167006242791099}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b8f2810a20460894690b9c5d4b433d23, type: 3}
   m_Name: 
@@ -128998,7 +128677,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5026167006640569944}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b8f2810a20460894690b9c5d4b433d23, type: 3}
   m_Name: 
@@ -129049,7 +128728,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5026167006819118605}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b8f2810a20460894690b9c5d4b433d23, type: 3}
   m_Name: 
@@ -133881,7 +133560,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5203183571520972764}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b8f2810a20460894690b9c5d4b433d23, type: 3}
   m_Name: 
@@ -133899,7 +133578,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5203183571593979351}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b8f2810a20460894690b9c5d4b433d23, type: 3}
   m_Name: 
@@ -134045,7 +133724,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5203183573145343850}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b8f2810a20460894690b9c5d4b433d23, type: 3}
   m_Name: 
@@ -134096,7 +133775,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5203183573269301055}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b8f2810a20460894690b9c5d4b433d23, type: 3}
   m_Name: 
@@ -138897,7 +138576,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4494262570011839257}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5cc3a1b54bd892d48a90638769f8334d, type: 3}
   m_Name: 
@@ -139386,7 +139065,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5400285163747750055}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: c72887219efa8994d938b47f07b6625e, type: 3}
   m_Name: 
@@ -139427,7 +139106,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5400285163747751699}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 7e4da86b1967f124486cd5cf4530fe9f, type: 3}
   m_Name: 
@@ -139546,18 +139225,6 @@ MonoBehaviour:
   inertia: 1
   flare: {fileID: 12100000, guid: ce173f431d1c4084a9ae42f80a202c16, type: 2}
   refreshRate: 30
---- !u!114 &5400285163736530513
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5400285163747785407}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1bc8ca0593957224185acb02da2730dc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!108 &5400285163736793829
 Light:
   m_ObjectHideFlags: 0
@@ -140316,97 +139983,6 @@ MeshCollider:
   m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: 4300036, guid: bf60a04756bd4bf4ca11cc3bbdaa6f1e, type: 3}
---- !u!114 &5400285163742442442
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5400285163747552949}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 06879672b9543184d8ee24d357b69487, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  visualRoot: {fileID: 5400285163747462827}
-  countdownSeconds: 10
-  rewindSeconds: 5
-  squashExpandDuration: 0.12
-  squashExpandMultiplier: 1.2
-  squashYMultiplier: 0.72
-  squashXZMultiplier: 1.12
-  shrinkDuration: 0.5
-  hiddenHoldDuration: 0.06
-  growDuration: 0.5
-  growBounce: 1.4
-  shrinkWindUp: 0.8
-  groundLayer:
-    serializedVersion: 2
-    m_Bits: 64
-  groundRayStartHeight: 5
-  groundRayDistance: 20
-  groundClearance: 0.05
-  recordInterval: 0.02
-  vampireSound: {fileID: 8300000, guid: cb081480f66e4894f9ca736d66283da6, type: 3}
-  soundInterval: 10
-  soundVolume: 1
-  playSoundImmediately: 1
-  logCountdown: 1
---- !u!114 &5400285163742442443
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5400285163747552949}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 462e22eee92c8f1429c49051e3eae632, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  breakableSkeletonPrefab: {fileID: 3098000407206897507, guid: 5664d57077d50de48b73efb45d4abd5b, type: 3}
-  obstacleLayers:
-    serializedVersion: 2
-    m_Bits: 128
-  minimumImpactSpeed: 3
-  hitCooldown: 0.5
-  carSpawnOffset: {x: 0, y: 0.5, z: 0}
-  spawnSpread: {x: 0.8, y: 0.4, z: 1.2}
-  boneMass: 0.2
-  explosionForce: 3
-  explosionRadius: 1.5
-  upwardForce: 1
-  spinForce: 2
-  boneSpawnInterval: 0.15
-  addBoxColliders: 1
-  boneLifetime: 12
-  skeletonSound: {fileID: 8300000, guid: 3398ba63f56ed174f877499fc9d0dbfe, type: 3}
-  soundInterval: 10
-  soundVolume: 1
-  playSoundImmediately: 1
-  triggerLevelFail: 1
---- !u!114 &5400285163742442444
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5400285163747552949}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 919dd86a8e0dd7c4dbd08335734a098a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  carVisualRoot: {fileID: 5400285163747462827}
-  minScaleMultiplier: 0.3
-  maxScaleMultiplier: 1.3
-  minWaitTime: 5
-  maxWaitTime: 10
-  scaleTransitionDuration: 0.75
-  witchSound: {fileID: 8300000, guid: a47950ee3eee339468e432f1085c6b5b, type: 3}
-  soundInterval: 10
-  soundVolume: 1
-  playSoundImmediately: 1
 --- !u!54 &5400285163742442445
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -142502,9 +142078,6 @@ GameObject:
   m_Component:
   - component: {fileID: 5400285163747462827}
   - component: {fileID: 5400285163742442445}
-  - component: {fileID: 5400285163742442444}
-  - component: {fileID: 5400285163742442443}
-  - component: {fileID: 5400285163742442442}
   m_Layer: 0
   m_Name: Player Car_3
   m_TagString: Player
@@ -143046,7 +142619,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5400285163747423765}
-  - component: {fileID: 5400285163736530513}
   m_Layer: 0
   m_Name: Wheel Camera
   m_TagString: Player
@@ -145256,97 +144828,6 @@ Rigidbody:
   m_Interpolate: 1
   m_Constraints: 0
   m_CollisionDetection: 0
---- !u!114 &6110569346141365345
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6110569346146744600}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 919dd86a8e0dd7c4dbd08335734a098a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  carVisualRoot: {fileID: 6110569346146326790}
-  minScaleMultiplier: 0.3
-  maxScaleMultiplier: 1.3
-  minWaitTime: 5
-  maxWaitTime: 10
-  scaleTransitionDuration: 0.75
-  witchSound: {fileID: 8300000, guid: a47950ee3eee339468e432f1085c6b5b, type: 3}
-  soundInterval: 10
-  soundVolume: 1
-  playSoundImmediately: 1
---- !u!114 &6110569346141365350
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6110569346146744600}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 462e22eee92c8f1429c49051e3eae632, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  breakableSkeletonPrefab: {fileID: 3098000407206897507, guid: 5664d57077d50de48b73efb45d4abd5b, type: 3}
-  obstacleLayers:
-    serializedVersion: 2
-    m_Bits: 128
-  minimumImpactSpeed: 3
-  hitCooldown: 0.5
-  carSpawnOffset: {x: 0, y: 0.5, z: 0}
-  spawnSpread: {x: 0.8, y: 0.4, z: 1.2}
-  boneMass: 0.2
-  explosionForce: 3
-  explosionRadius: 1.5
-  upwardForce: 1
-  spinForce: 2
-  boneSpawnInterval: 0.15
-  addBoxColliders: 1
-  boneLifetime: 12
-  skeletonSound: {fileID: 8300000, guid: 3398ba63f56ed174f877499fc9d0dbfe, type: 3}
-  soundInterval: 10
-  soundVolume: 1
-  playSoundImmediately: 1
-  triggerLevelFail: 1
---- !u!114 &6110569346141365351
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6110569346146744600}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 06879672b9543184d8ee24d357b69487, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  visualRoot: {fileID: 6110569346146326790}
-  countdownSeconds: 10
-  rewindSeconds: 5
-  squashExpandDuration: 0.12
-  squashExpandMultiplier: 1.2
-  squashYMultiplier: 0.72
-  squashXZMultiplier: 1.12
-  shrinkDuration: 0.5
-  hiddenHoldDuration: 0.06
-  growDuration: 0.5
-  growBounce: 1.4
-  shrinkWindUp: 0.8
-  groundLayer:
-    serializedVersion: 2
-    m_Bits: 64
-  groundRayStartHeight: 5
-  groundRayDistance: 20
-  groundClearance: 0.05
-  recordInterval: 0.02
-  vampireSound: {fileID: 8300000, guid: cb081480f66e4894f9ca736d66283da6, type: 3}
-  soundInterval: 10
-  soundVolume: 1
-  playSoundImmediately: 1
-  logCountdown: 1
 --- !u!33 &6110569346143371288
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -147389,7 +146870,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6110569346146345400}
-  - component: {fileID: 6110569346153081340}
   m_Layer: 0
   m_Name: Wheel Camera
   m_TagString: Player
@@ -147682,7 +147162,6 @@ GameObject:
   m_Component:
   - component: {fileID: 6110569346146261732}
   - component: {fileID: 6110569346151510132}
-  - component: {fileID: 6110569346153060602}
   m_Layer: 8
   m_Name: ShadowProjector
   m_TagString: Untagged
@@ -148045,9 +147524,6 @@ GameObject:
   m_Component:
   - component: {fileID: 6110569346146326790}
   - component: {fileID: 6110569346141365344}
-  - component: {fileID: 6110569346141365345}
-  - component: {fileID: 6110569346141365350}
-  - component: {fileID: 6110569346141365351}
   m_Layer: 0
   m_Name: Player Car_7
   m_TagString: Player
@@ -149118,18 +148594,6 @@ MonoBehaviour:
   inertia: 1
   flare: {fileID: 0}
   refreshRate: 30
---- !u!114 &6110569346153060602
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6110569346146541758}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7e4da86b1967f124486cd5cf4530fe9f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!114 &6110569346153061676
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -149222,18 +148686,6 @@ MonoBehaviour:
   noTexture: 1
   applyAlpha: 0
   multiplier: 1
---- !u!114 &6110569346153081340
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6110569346146512146}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1bc8ca0593957224185acb02da2730dc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!114 &6110569346153081650
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -149338,7 +148790,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6110569346146543370}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: c72887219efa8994d938b47f07b6625e, type: 3}
   m_Name: 
@@ -149662,7 +149114,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2333536621425089716}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5cc3a1b54bd892d48a90638769f8334d, type: 3}
   m_Name: 
@@ -162282,7 +161734,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6429163169233869023}
-  - component: {fileID: 6429163169240600731}
   m_Layer: 3
   m_Name: Wheel Camera
   m_TagString: Player
@@ -162663,7 +162114,6 @@ GameObject:
   m_Component:
   - component: {fileID: 6429163169233789827}
   - component: {fileID: 6429163169239025939}
-  - component: {fileID: 6429163169240588701}
   m_Layer: 8
   m_Name: ShadowProjector
   m_TagString: Untagged
@@ -164770,18 +164220,6 @@ MonoBehaviour:
   inertia: 1
   flare: {fileID: 12100000, guid: ce173f431d1c4084a9ae42f80a202c16, type: 2}
   refreshRate: 30
---- !u!114 &6429163169240588701
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6429163169233541593}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7e4da86b1967f124486cd5cf4530fe9f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!114 &6429163169240588749
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -164828,18 +164266,6 @@ MonoBehaviour:
   inertia: 1
   flare: {fileID: 12100000, guid: ce173f431d1c4084a9ae42f80a202c16, type: 2}
   refreshRate: 30
---- !u!114 &6429163169240600731
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6429163169233507445}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1bc8ca0593957224185acb02da2730dc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!114 &6429163169240601173
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -164961,7 +164387,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6429163169233542765}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: c72887219efa8994d938b47f07b6625e, type: 3}
   m_Name: 
@@ -174885,7 +174311,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6628234926167878133}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b8f2810a20460894690b9c5d4b433d23, type: 3}
   m_Name: 
@@ -175029,7 +174455,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6628234926296037792}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b8f2810a20460894690b9c5d4b433d23, type: 3}
   m_Name: 
@@ -175047,7 +174473,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6628234926767360797}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b8f2810a20460894690b9c5d4b433d23, type: 3}
   m_Name: 
@@ -175191,7 +174617,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6628234926844561686}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b8f2810a20460894690b9c5d4b433d23, type: 3}
   m_Name: 
@@ -178265,9 +177691,6 @@ GameObject:
   m_Component:
   - component: {fileID: 7339865730378091836}
   - component: {fileID: 7339865730380935258}
-  - component: {fileID: 7339865730380935259}
-  - component: {fileID: 7339865730380935260}
-  - component: {fileID: 7339865730380935261}
   m_Layer: 0
   m_Name: Player Car_4
   m_TagString: Player
@@ -178754,7 +178177,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7339865730378052994}
-  - component: {fileID: 7339865730383805894}
   m_Layer: 0
   m_Name: Wheel Camera
   m_TagString: Player
@@ -179866,97 +179288,6 @@ Rigidbody:
   m_Interpolate: 1
   m_Constraints: 0
   m_CollisionDetection: 0
---- !u!114 &7339865730380935259
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7339865730377657634}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 919dd86a8e0dd7c4dbd08335734a098a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  carVisualRoot: {fileID: 7339865730378091836}
-  minScaleMultiplier: 0.3
-  maxScaleMultiplier: 1.3
-  minWaitTime: 5
-  maxWaitTime: 10
-  scaleTransitionDuration: 0.75
-  witchSound: {fileID: 8300000, guid: a47950ee3eee339468e432f1085c6b5b, type: 3}
-  soundInterval: 10
-  soundVolume: 1
-  playSoundImmediately: 1
---- !u!114 &7339865730380935260
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7339865730377657634}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 462e22eee92c8f1429c49051e3eae632, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  breakableSkeletonPrefab: {fileID: 3098000407206897507, guid: 5664d57077d50de48b73efb45d4abd5b, type: 3}
-  obstacleLayers:
-    serializedVersion: 2
-    m_Bits: 128
-  minimumImpactSpeed: 3
-  hitCooldown: 0.5
-  carSpawnOffset: {x: 0, y: 0.5, z: 0}
-  spawnSpread: {x: 0.8, y: 0.4, z: 1.2}
-  boneMass: 0.2
-  explosionForce: 3
-  explosionRadius: 1.5
-  upwardForce: 1
-  spinForce: 2
-  boneSpawnInterval: 0.15
-  addBoxColliders: 1
-  boneLifetime: 12
-  skeletonSound: {fileID: 8300000, guid: 3398ba63f56ed174f877499fc9d0dbfe, type: 3}
-  soundInterval: 10
-  soundVolume: 1
-  playSoundImmediately: 1
-  triggerLevelFail: 1
---- !u!114 &7339865730380935261
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7339865730377657634}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 06879672b9543184d8ee24d357b69487, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  visualRoot: {fileID: 7339865730378091836}
-  countdownSeconds: 10
-  rewindSeconds: 5
-  squashExpandDuration: 0.12
-  squashExpandMultiplier: 1.2
-  squashYMultiplier: 0.72
-  squashXZMultiplier: 1.12
-  shrinkDuration: 0.5
-  hiddenHoldDuration: 0.06
-  growDuration: 0.5
-  growBounce: 1.4
-  shrinkWindUp: 0.8
-  groundLayer:
-    serializedVersion: 2
-    m_Bits: 64
-  groundRayStartHeight: 5
-  groundRayDistance: 20
-  groundClearance: 0.05
-  recordInterval: 0.02
-  vampireSound: {fileID: 8300000, guid: cb081480f66e4894f9ca736d66283da6, type: 3}
-  soundInterval: 10
-  soundVolume: 1
-  playSoundImmediately: 1
-  logCountdown: 1
 --- !u!54 &7339865730380964224
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -180120,7 +179451,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7339865730377724720}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: c72887219efa8994d938b47f07b6625e, type: 3}
   m_Name: 
@@ -180261,18 +179592,6 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: df49e4c9448a62f4b9f91d03ef06dfb7, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
---- !u!114 &7339865730383805894
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7339865730377759016}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1bc8ca0593957224185acb02da2730dc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
 --- !u!114 &7339865730383806216
@@ -181344,7 +180663,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1257359433355675790}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5cc3a1b54bd892d48a90638769f8334d, type: 3}
   m_Name: 
@@ -191186,7 +190505,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8417758546632591498}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b8f2810a20460894690b9c5d4b433d23, type: 3}
   m_Name: 
@@ -191204,7 +190523,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8417758546727094913}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b8f2810a20460894690b9c5d4b433d23, type: 3}
   m_Name: 
@@ -191383,7 +190702,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8417758548206283362}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b8f2810a20460894690b9c5d4b433d23, type: 3}
   m_Name: 
@@ -191401,7 +190720,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8417758548317141559}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b8f2810a20460894690b9c5d4b433d23, type: 3}
   m_Name: 

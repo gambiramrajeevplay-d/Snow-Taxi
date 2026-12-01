@@ -268,6 +268,7 @@ GameObject:
   - component: {fileID: 1092180512529387983}
   - component: {fileID: 1092180512529387976}
   - component: {fileID: 1092180512529387977}
+  - component: {fileID: 5987869222159505250}
   m_Layer: 0
   m_Name: Player Car_7
   m_TagString: Player
@@ -1056,6 +1057,21 @@ MonoBehaviour:
   soundVolume: 1
   playSoundImmediately: 1
   logCountdown: 1
+--- !u!114 &5987869222159505250
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1092180512526109878}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 334cb77909642c34fb28938a61a45bdf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  coinClip: {fileID: 8300000, guid: fd2941470a9b9ec4e933178b1fc1e532, type: 3}
+  coinVolume: 1
+  pickupSource: {fileID: 0}
 --- !u!1 &1092180512526110794
 GameObject:
   m_ObjectHideFlags: 0
