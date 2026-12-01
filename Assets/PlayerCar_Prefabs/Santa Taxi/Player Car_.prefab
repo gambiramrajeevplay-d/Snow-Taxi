@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 339911460985470475}
   - component: {fileID: 8806394684937477354}
   - component: {fileID: 2703686109312271444}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Wheel_F001_Wheel_0.001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -95,7 +95,7 @@ GameObject:
   - component: {fileID: 2040596266545974426}
   - component: {fileID: 1785162490191120425}
   - component: {fileID: 2619739365540708631}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Coupe Body_Glass_0.001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -192,7 +192,7 @@ GameObject:
   m_Component:
   - component: {fileID: 44047180462617838}
   - component: {fileID: 6007492781795098311}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: GameObject
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -239,7 +239,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4784411381878402218}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Wheel Colliders
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -276,7 +276,7 @@ GameObject:
   - component: {fileID: 4784411381992502986}
   - component: {fileID: 4784411381992502987}
   - component: {fileID: 4784411381992502988}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Wheel_F003_Wheel_0.001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -357,7 +357,7 @@ GameObject:
   - component: {fileID: 4784411382031955141}
   - component: {fileID: 4784411382031955140}
   - component: {fileID: 4784411382031955139}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Wheel_F002_Wheel_0.001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -438,7 +438,7 @@ GameObject:
   - component: {fileID: 4784411383571777146}
   - component: {fileID: 4784411383571777145}
   - component: {fileID: 4784411383571777144}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Wheel_F001_Wheel_0.001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -519,7 +519,7 @@ GameObject:
   - component: {fileID: 4784411383729296941}
   - component: {fileID: 4784411383729296940}
   - component: {fileID: 4784411383729296939}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Wheel_F_Wheel_0.001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -600,7 +600,7 @@ GameObject:
   - component: {fileID: 5994390972472022410}
   - component: {fileID: 8293907441484361563}
   - component: {fileID: 846622823941443155}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Wheel_F_Wheel_0.001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1976,7 +1976,7 @@ GameObject:
   m_Component:
   - component: {fileID: 6010114172819196366}
   - component: {fileID: 6010114172824846730}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Wheel Camera
   m_TagString: Player
   m_Icon: {fileID: -1412012063857583412, guid: 0000000000000000d000000000000000, type: 0}
@@ -3313,7 +3313,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6010114172819158750}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: COM
   m_TagString: Player
   m_Icon: {fileID: 0}
@@ -3409,7 +3409,7 @@ GameObject:
   m_Component:
   - component: {fileID: 6010114172819085536}
   - component: {fileID: 6010114172824879136}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Chassis
   m_TagString: Player
   m_Icon: {fileID: 0}
@@ -4644,7 +4644,7 @@ GameObject:
   - component: {fileID: 6010114172815789072}
   - component: {fileID: 6010114172815789073}
   - component: {fileID: 8209889549393520222}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Player Car_
   m_TagString: Player
   m_Icon: {fileID: 0}
@@ -5447,6 +5447,8 @@ MonoBehaviour:
   coinClip: {fileID: 8300000, guid: fd2941470a9b9ec4e933178b1fc1e532, type: 3}
   coinVolume: 1
   pickupSource: {fileID: 0}
+  coinCollectEffectPrefab: {fileID: 0}
+  effectDestroyTime: 2
 --- !u!1 &6010114172819067986
 GameObject:
   m_ObjectHideFlags: 0
@@ -15856,7 +15858,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6014668762052469824}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Get Out Pos
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -16330,7 +16332,7 @@ GameObject:
   - component: {fileID: 5294029016124719784}
   - component: {fileID: 5641039129306117617}
   - component: {fileID: 7285053192410858011}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Wheel_F002_Wheel_0.001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -16413,7 +16415,7 @@ GameObject:
   - component: {fileID: 4827813537856394330}
   - component: {fileID: 8774585731457013804}
   - component: {fileID: 3813678578625444964}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Navi_arrow
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -16496,7 +16498,7 @@ GameObject:
   - component: {fileID: 6418803131952066706}
   - component: {fileID: 5439908896085709258}
   - component: {fileID: 4296813351307320532}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Wheel_F003_Wheel_0.001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -16577,7 +16579,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7415699624746344321}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: 'car1 '
   m_TagString: Untagged
   m_Icon: {fileID: 0}

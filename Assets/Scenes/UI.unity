@@ -4859,7 +4859,9 @@ MonoBehaviour:
   sceneNameToLoad: Level_6
   levelToLoad: 6
   isPaidLevel: 1
-  lockImage: {fileID: 1593553940}
+  lockedImage: {fileID: 0}
+  unlockedImage: {fileID: 0}
+  completedImage: {fileID: 0}
   levelSelectionUI: {fileID: 1503540866}
   loadingScreen: {fileID: 947702002}
   loadingScreentab: {fileID: 1436418166}
@@ -8015,7 +8017,9 @@ MonoBehaviour:
   sceneNameToLoad: Level_9
   levelToLoad: 9
   isPaidLevel: 1
-  lockImage: {fileID: 64412907}
+  lockedImage: {fileID: 0}
+  unlockedImage: {fileID: 0}
+  completedImage: {fileID: 0}
   levelSelectionUI: {fileID: 1503540866}
   loadingScreen: {fileID: 947702002}
   loadingScreentab: {fileID: 1436418166}
@@ -9567,7 +9571,9 @@ MonoBehaviour:
   sceneNameToLoad: Level_4
   levelToLoad: 4
   isPaidLevel: 0
-  lockImage: {fileID: 1101016293}
+  lockedImage: {fileID: 0}
+  unlockedImage: {fileID: 0}
+  completedImage: {fileID: 0}
   levelSelectionUI: {fileID: 1503540866}
   loadingScreen: {fileID: 947702002}
   loadingScreentab: {fileID: 1436418166}
@@ -10030,7 +10036,9 @@ MonoBehaviour:
   sceneNameToLoad: Level_11
   levelToLoad: 11
   isPaidLevel: 1
-  lockImage: {fileID: 1657780368}
+  lockedImage: {fileID: 0}
+  unlockedImage: {fileID: 0}
+  completedImage: {fileID: 0}
   levelSelectionUI: {fileID: 1503540866}
   loadingScreen: {fileID: 947702002}
   loadingScreentab: {fileID: 1436418166}
@@ -13536,7 +13544,9 @@ MonoBehaviour:
   sceneNameToLoad: Level_2
   levelToLoad: 2
   isPaidLevel: 0
-  lockImage: {fileID: 1443376013}
+  lockedImage: {fileID: 0}
+  unlockedImage: {fileID: 0}
+  completedImage: {fileID: 0}
   levelSelectionUI: {fileID: 1503540866}
   loadingScreen: {fileID: 947702002}
   loadingScreentab: {fileID: 1436418166}
@@ -13813,7 +13823,9 @@ MonoBehaviour:
   sceneNameToLoad: Level_15
   levelToLoad: 15
   isPaidLevel: 1
-  lockImage: {fileID: 1596346584}
+  lockedImage: {fileID: 0}
+  unlockedImage: {fileID: 0}
+  completedImage: {fileID: 0}
   levelSelectionUI: {fileID: 1503540866}
   loadingScreen: {fileID: 947702002}
   loadingScreentab: {fileID: 1436418166}
@@ -16671,7 +16683,9 @@ MonoBehaviour:
   sceneNameToLoad: Level_3
   levelToLoad: 3
   isPaidLevel: 0
-  lockImage: {fileID: 1439723063}
+  lockedImage: {fileID: 0}
+  unlockedImage: {fileID: 0}
+  completedImage: {fileID: 0}
   levelSelectionUI: {fileID: 1503540866}
   loadingScreen: {fileID: 947702002}
   loadingScreentab: {fileID: 1436418166}
@@ -20290,7 +20304,9 @@ MonoBehaviour:
   sceneNameToLoad: Level_14
   levelToLoad: 14
   isPaidLevel: 1
-  lockImage: {fileID: 439546567}
+  lockedImage: {fileID: 0}
+  unlockedImage: {fileID: 0}
+  completedImage: {fileID: 0}
   levelSelectionUI: {fileID: 1503540866}
   loadingScreen: {fileID: 947702002}
   loadingScreentab: {fileID: 1436418166}
@@ -22248,7 +22264,9 @@ MonoBehaviour:
   sceneNameToLoad: Level_1
   levelToLoad: 1
   isPaidLevel: 0
-  lockImage: {fileID: 0}
+  lockedImage: {fileID: 0}
+  unlockedImage: {fileID: 0}
+  completedImage: {fileID: 0}
   levelSelectionUI: {fileID: 1503540866}
   loadingScreen: {fileID: 947702002}
   loadingScreentab: {fileID: 1436418166}
@@ -23934,7 +23952,9 @@ MonoBehaviour:
   sceneNameToLoad: Level_10
   levelToLoad: 10
   isPaidLevel: 1
-  lockImage: {fileID: 1877400260}
+  lockedImage: {fileID: 0}
+  unlockedImage: {fileID: 0}
+  completedImage: {fileID: 0}
   levelSelectionUI: {fileID: 1503540866}
   loadingScreen: {fileID: 947702002}
   loadingScreentab: {fileID: 1436418166}
@@ -26098,7 +26118,9 @@ MonoBehaviour:
   sceneNameToLoad: Level_8
   levelToLoad: 8
   isPaidLevel: 1
-  lockImage: {fileID: 403066464}
+  lockedImage: {fileID: 0}
+  unlockedImage: {fileID: 0}
+  completedImage: {fileID: 0}
   levelSelectionUI: {fileID: 1503540866}
   loadingScreen: {fileID: 947702002}
   loadingScreentab: {fileID: 1436418166}
@@ -26837,7 +26859,9 @@ MonoBehaviour:
   sceneNameToLoad: Level_13
   levelToLoad: 13
   isPaidLevel: 1
-  lockImage: {fileID: 1340368660}
+  lockedImage: {fileID: 0}
+  unlockedImage: {fileID: 0}
+  completedImage: {fileID: 0}
   levelSelectionUI: {fileID: 1503540866}
   loadingScreen: {fileID: 947702002}
   loadingScreentab: {fileID: 1436418166}
@@ -30795,7 +30819,9 @@ MonoBehaviour:
   sceneNameToLoad: Level_5
   levelToLoad: 5
   isPaidLevel: 1
-  lockImage: {fileID: 1803487908}
+  lockedImage: {fileID: 0}
+  unlockedImage: {fileID: 0}
+  completedImage: {fileID: 0}
   levelSelectionUI: {fileID: 1503540866}
   loadingScreen: {fileID: 947702002}
   loadingScreentab: {fileID: 1436418166}
@@ -33246,7 +33272,9 @@ MonoBehaviour:
   sceneNameToLoad: Level_7
   levelToLoad: 7
   isPaidLevel: 1
-  lockImage: {fileID: 118648520}
+  lockedImage: {fileID: 0}
+  unlockedImage: {fileID: 0}
+  completedImage: {fileID: 0}
   levelSelectionUI: {fileID: 1503540866}
   loadingScreen: {fileID: 947702002}
   loadingScreentab: {fileID: 1436418166}
@@ -36818,7 +36846,9 @@ MonoBehaviour:
   sceneNameToLoad: Level_12
   levelToLoad: 12
   isPaidLevel: 1
-  lockImage: {fileID: 260217128}
+  lockedImage: {fileID: 0}
+  unlockedImage: {fileID: 0}
+  completedImage: {fileID: 0}
   levelSelectionUI: {fileID: 1503540866}
   loadingScreen: {fileID: 947702002}
   loadingScreentab: {fileID: 1436418166}
