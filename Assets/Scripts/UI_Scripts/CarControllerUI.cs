@@ -6,6 +6,14 @@ using UnityEngine.EventSystems;
 
 public class CarControllerUI : MonoBehaviour
 {
+    //public static CarControllerUI instance;
+
+    //public int currentjet;
+    //private void Awake()
+    //{
+    //    instance = this;
+    //}
+
     private const int TOTAL_CARS = 6;
     private const int SPECIAL_CAR_INDEX = 1;
     private const int SPECIAL_CAR_PRICE = 2500;
@@ -51,8 +59,11 @@ public class CarControllerUI : MonoBehaviour
     [SerializeField] private float notEnoughPopupDuration = 5f;
     private Coroutine notEnoughPopupCoroutine;
 
+
+
     [Header("Names")]
     [SerializeField]
+
     private string[] carNames =
     {
         //"Nitrohawk",

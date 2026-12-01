@@ -61,6 +61,7 @@ public class Pauser : MonoBehaviour
 
     private void Update()
     {
+        // Don't allow pause when the game is finished.
         if (PauseLocked ||
             instructionPanelLock ||
             IsGameFinished() ||
@@ -69,11 +70,12 @@ public class Pauser : MonoBehaviour
             return;
         }
 
+        if (GameManager.Instance.winPanel.activeInHierarchy || GameManager.Instance.losePanel.activeInHierarchy)
+            return;
         if (Input.GetKeyDown(KeyCode.Escape))
         {
-            if (isPaused)
-                Resume();
-            else
+           
+
                 Pause();
         }
     }
@@ -86,21 +88,21 @@ public class Pauser : MonoBehaviour
 
     public void Pause()
     {
-        if (PauseLocked ||
-            instructionPanelLock ||
-            IsGameFinished() ||
-            isPaused)
-        {
-            return;
-        }
+        //if (PauseLocked ||
+        //    instructionPanelLock ||
+        //    IsGameFinished() ||
+        //    isPaused)
+        //{
+        //    return;
+        //}
 
-        isPaused = true;
+      //  isPaused = true;
         Time.timeScale = 0f;
 
-        if (LevelObject != null)
-            LevelObject.SetActive(false);
+        //if (LevelObject != null)
+        //    LevelObject.SetActive(false);
 
-        if (PausePannel != null)
+        //if (PausePannel != null)
             PausePannel.SetActive(true);
 
         UpdatePauseButton();
@@ -109,20 +111,20 @@ public class Pauser : MonoBehaviour
 
     public void Resume()
     {
-        if (PauseLocked ||
-            instructionPanelLock ||
-            IsGameFinished())
-        {
-            return;
-        }
+        //if (PauseLocked ||
+        //    instructionPanelLock ||
+        //    IsGameFinished())
+        //{
+        //    return;
+        //}
 
         if (PausePannel != null)
             PausePannel.SetActive(false);
 
-        if (LevelObject != null)
-            LevelObject.SetActive(true);
+        //if (LevelObject != null)
+        //    LevelObject.SetActive(true);
 
-        isPaused = false;
+        //isPaused = false;
         Time.timeScale = 1f;
 
         UpdatePauseButton();
@@ -197,14 +199,12 @@ public class Pauser : MonoBehaviour
         if (PauseButton == null)
             return;
 
-        // Never show the pause button on Android TV / Fire TV.
         if (isTVPlatform)
         {
             PauseButton.SetActive(false);
             return;
         }
 
-        // Show on non-TV platforms only when pausing is allowed.
         bool shouldShow =
             !PauseLocked &&
             !instructionPanelLock &&

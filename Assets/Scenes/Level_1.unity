@@ -5788,6 +5788,8 @@ MonoBehaviour:
   arrow: {fileID: 919132148998063020}
   stopPlayerDuringPickup: 1
   dropTriggerObject: {fileID: 1284133512}
+  dropDirectionArrows: []
+  hideArrowsAtStart: 1
   stopDuration: 0.9
   controlLossDelay: 0.35
   ghostEffect: {fileID: 7317093909582749645, guid: 96b8b8e8ee1e83f46968905ef6eafad2, type: 3}
@@ -6024,6 +6026,7 @@ MonoBehaviour:
   controlResumeDelay: 0.25
   stopDuration: 0.9
   controlLossDelay: 0.35
+  lockCarRotation: 1
   disableAllEffectsOnDrop: 1
   stopPassengerEffectAudio: 1
   finishNotificationDelay: 0

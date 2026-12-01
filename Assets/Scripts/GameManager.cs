@@ -10,8 +10,8 @@ public class GameManager : MonoBehaviour
     public static GameManager Instance { get; private set; }
 
     [Header("Win / Lose Panels")]
-    [SerializeField] private GameObject winPanel;
-    [SerializeField] private GameObject losePanel;
+   public  GameObject winPanel;
+   public  GameObject losePanel;
 
     [Header("Level GameObject")]
     [SerializeField] private string levelGameObjectName = "Level";
@@ -40,6 +40,9 @@ public class GameManager : MonoBehaviour
     [Header("Coin Settings")]
     [SerializeField] private string coinsPlayerPrefsKey = "TotalCoins";
 
+    [Header("Player Car Selection")]
+    [SerializeField] private GameObject[] allCars;
+
     private bool resultStarted;
     private bool isLoadingScene;
 
@@ -54,6 +57,10 @@ public class GameManager : MonoBehaviour
         }
 
         Instance = this;
+
+
+        // Activate selected car
+        ActivateSelectedCar();
 
         // Find the gameplay level.
         levelGameObject = GameObject.Find(levelGameObjectName);
@@ -88,6 +95,35 @@ public class GameManager : MonoBehaviour
             Debug.LogWarning("GameManager: Lose Panel is not assigned.", this);
 
         Debug.Log("GameManager: Initialized successfully.", this);
+
+
+    }
+
+    private void ActivateSelectedCar()
+    {
+        int selectedCar = PlayerPrefs.GetInt("selectedTruck", 0);
+
+        // Turn off all cars
+        for (int i = 0; i < allCars.Length; i++)
+        {
+            if (allCars[i] != null)
+                allCars[i].SetActive(false);
+        }
+
+        // Activate selected car
+        if (selectedCar >= 0 && selectedCar < allCars.Length)
+        {
+            if (allCars[selectedCar] != null)
+            {
+                allCars[selectedCar].SetActive(true);
+
+                Debug.Log("Selected Car Activated: " + selectedCar);
+            }
+        }
+        else
+        {
+            Debug.LogWarning("Invalid selected car index: " + selectedCar);
+        }
     }
 
     // Called when the passenger has been dropped off.
@@ -150,7 +186,8 @@ public class GameManager : MonoBehaviour
             return;
 
         resultStarted = true;
-        Time.timeScale = 1f;
+
+        DisablePausePanel();
 
         Debug.Log("GameManager: WinGame() called.", this);
 
@@ -174,7 +211,8 @@ public class GameManager : MonoBehaviour
             return;
 
         resultStarted = true;
-        Time.timeScale = 1f;
+
+        DisablePausePanel();
 
         Debug.Log("GameManager: LoseGame() called.", this);
 
@@ -411,5 +449,16 @@ public class GameManager : MonoBehaviour
         if (Instance == this)
             Instance = null;
     }
+    private void DisablePausePanel()
+    {
+        if (Pauser.instance != null)
+        {
+            if (Pauser.instance.PausePannel != null)
+                Pauser.instance.PausePannel.SetActive(false);
 
+            Pauser.instance.enabled = false;
+        }
+
+        Time.timeScale = 1f;
+    }
 }

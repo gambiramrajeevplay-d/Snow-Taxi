@@ -85,30 +85,32 @@ public class RCC_MobileButtons : MonoBehaviour
         RCC_SceneManager.OnVehicleChanged += CheckController;
     }
 
-    //private void CheckController(){
+    //private void CheckController()
+    //{
 
-    //	if (!RCC_SceneManager.Instance.activePlayerVehicle)
-    //		return;
+    //    if (!RCC_SceneManager.Instance.activePlayerVehicle)
+    //        return;
 
 
-    //	if (Application.isEditor)
-    //	{
-    //		RCCSettings.controllerType = RCC_Settings.ControllerType.Keyboard;
-    //	}
-    //	if (RCCSettings.controllerType == RCC_Settings.ControllerType.Mobile) {
+    //    if (Application.isEditor)
+    //    {
+    //        RCCSettings.controllerType = RCC_Settings.ControllerType.Keyboard;
+    //    }
+    //    if (RCCSettings.controllerType == RCC_Settings.ControllerType.Mobile)
+    //    {
 
-    //		EnableButtons ();
-    //		return;
+    //        EnableButtons();
+    //        return;
 
-    //	} 
+    //    }
 
-    //	else
-    //	{
+    //    else
+    //    {
 
-    //		DisableButtons ();
-    //		return;
+    //        DisableButtons();
+    //        return;
 
-    //	}
+    //    }
 
     //}
     private void CheckController()

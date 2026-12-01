@@ -106,7 +106,7 @@ public class IAP_Handler : MonoBehaviour
 
         int unlocked = 0;
 
-        for (int i = 1; i < 9 && unlocked < 4; i++)
+        for (int i = 1; i < 9 && unlocked < 3; i++)
         {
             if (!CurrecnyManager.instance.IsCarUnlocked(i))
             {
